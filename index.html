@@ -1,0 +1,931 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="main.css">
+  <link rel="stylesheet" href="src/bootstrap-icons/bootstrap-icons.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    integrity="sha512-TmZ0kPpp..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<body dir="rtl">
+
+  <!-- #region Navbar Section -->
+  <div class="shadow-md fixed bg-white w-full top-0 z-50">
+    <div class="container py-2 bg-white mx-auto md:px-4">
+
+      <nav
+        class="nav flex flex-wrap p-1 md:p-0 md:pb-4 lg:p-1 md:mt-0 lg:mt-4 mt-4 pb-6 justify-center items-center lg:pb-6 md:justify-between sm:justify-center md:flex-nowrap">
+
+        <!-- #region Navbar List -->
+        <div class="flex">
+          <h1 class="logo text-2xl text-[1.25rem] lg:text-[1.5rem] ml-[1rem]">سرای استوک</h1>
+          <div class="list">
+            <ul class="list-none flex">
+              <li class="ml-6 md:ml-3 md:mr-5 text-[14px] lg:text-[1rem]"><a href="#">محصولات</a></li>
+              <li class="ml-6 md:ml-9 text-[14px] lg:text-[1rem]"><a href="#">برندها</a></li>
+              <li class="ml-6 md:ml-9 text-[14px] lg:text-[1rem]"><a href="#">بلاگ</a></li>
+              <li class="ml-6 md:ml-9 text-[14px] lg:text-[1rem]"><a href="#">تماس ما</a></li>
+              <li class="text-[14px] lg:text-[1rem]"><a href="#">درباره ما</a></li>
+            </ul>
+          </div>
+        </div>
+        <!-- #endregion Navbar List -->
+
+        <!-- #region Search & Cart -->
+        <div class="flex sm:justify-center md:flex-col lg:flex-row mt-4 lg:mt-0">
+
+          <!-- #region Search Box -->
+          <div class="relative lg:ml-3 ml-3 md:ml-0">
+            <i class="bi bi-search absolute left-4 top-1/2 -translate-y-1/2 text-gray-600 text-xl"></i>
+            <input type="text" placeholder="جستجو..."
+              class="border-2 text-gray-500 border-gray-300 rounded-md px-7 py-1.5 lg:py-1.5 focus:outline-none lg:py-1">
+          </div>
+          <!-- #endregion Search Box -->
+
+          <!-- #region Cart & Login Button -->
+          <div class="flex md:flex-col lg:flex-row md:justify-between md:mt-2 lg:mt-0 gap-2">
+            <!-- Cart Icon -->
+            <div class="rounded-md px-4 border-2 border-gray-300 flex items-center justify-center h-10">
+              <i class="bi bi-cart4 text-[18px] cursor-pointer"></i>
+            </div>
+            <!-- Login Button -->
+            <button class="text-white bg-blue-500 hover:bg-blue-600 font-bold md:px-6 px-3 rounded h-10">
+              ورود/ثبت نام
+            </button>
+          </div>
+          <!-- #endregion Cart & Login Button -->
+
+        </div>
+        <!-- #endregion Search & Cart -->
+
+      </nav>
+
+    </div>
+  </div>
+  <!-- #endregion Navbar Section -->
+
+
+
+  <!-- #region products & hero -->
+  <div class="container mx-auto xl:px-4 md:px-4 mt-[11rem] md:mt-[14rem] lg:mt-[10rem]">
+
+    <!-- #region hero -->
+    <section class="lg:w-full w-[88%] md:w-full mx-auto">
+      <div class="w-full mx-auto">
+        <img src="src/images/hero.jpg" class="w-full h-auto rounded-lg" alt="hero-photo">
+      </div>
+    </section>
+    <!-- #endregion hero -->
+
+
+
+    <!-- #region title products -->
+    <div class="text-center mt-[3rem] md:mt-[4rem] ">
+      <h1 class="inline-block font-bold text-xl">
+        فروشگاه انلاین لپتاپ استوک
+        <svg class="w-52 h-4 mt-1 mx-auto" viewBox="0 0 300 10" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0 5 Q75 0 150 5 T300 5" stroke="#F9A8D4" stroke-width="3" fill="transparent" />
+        </svg>
+      </h1>
+    </div>
+    <!-- #endregion title products -->
+
+
+
+
+    <!-- #region card products -->
+    <section
+      class="Category w-[88%] md:w-full lg:w-full flex flex-wrap justify-center items-center gap-4 mt-[3rem] md:mt-[4rem] mx-auto">
+
+      <!-- #region card 1 -->
+      <div
+        class="w-full sm:w-full md:w-[48%] lg:w-[32%] h-[120px] rounded-[25px] shadow-lg hover:shadow-2xl hover:-translate-y-1 transition-transform transition-shadow bg-gradient-to-br from-[#a4d0fc] to-[#caa8c5] flex items-center justify-end">
+        <div class="flex justify-between items-center w-full px-7">
+          <div>
+            <p class="font-bold mb-2 text-gray-800 text-xl">اچ‌‍‌پی HP</p>
+            <button
+              class="cursor-pointer text-[12px] py-1 text-gray-800 bg-pink-300 hover:bg-[#e1a9b3] font-bold rounded-lg px-5 lg:px-3">مشاهده
+              و خرید</button>
+          </div>
+          <img src="src/images/image1.png" class="w-[150px] h-auto">
+        </div>
+      </div>
+      <!-- #endregion card 1 -->
+
+      <!-- #region card 2 -->
+      <div
+        class="w-full sm:w-full md:w-[48%] lg:w-[32%] h-[120px] rounded-[25px] shadow-lg hover:shadow-2xl hover:-translate-y-1 transition-transform transition-shadow bg-gradient-to-br from-[#a4d0fc] to-[#caa8c5] flex items-center justify-end">
+        <div class="flex justify-between items-center w-full px-7">
+          <div>
+            <p class="font-bold mb-2 text-gray-800 text-xl">اچ‌‍‌پی HP</p>
+            <button
+              class="cursor-pointer text-[12px] py-1 text-gray-800 bg-pink-300 hover:bg-[#e1a9b3] font-bold rounded-lg px-5 lg:px-3">مشاهده
+              و خرید</button>
+          </div>
+          <img src="src/images/image2.png" class="w-[150px] h-auto">
+        </div>
+      </div>
+      <!-- #endregion card 2-->
+
+      <!-- #region card 3 -->
+      <div
+        class="w-full sm:w-full md:w-[48%] lg:w-[32%] h-[120px] rounded-[25px] shadow-lg hover:shadow-2xl hover:-translate-y-1 transition-transform transition-shadow bg-gradient-to-br from-[#a4d0fc] to-[#caa8c5] flex items-center justify-end">
+        <div class="flex justify-between items-center w-full px-7">
+          <div>
+            <p class="font-bold mb-2 text-gray-800 text-xl">ایسوس ASUS</p>
+            <button
+              class="cursor-pointer text-[12px] py-1 text-gray-800 bg-pink-300 hover:bg-[#e1a9b3] font-bold rounded-lg px-5 lg:px-3">مشاهده
+              و خرید</button>
+          </div>
+          <img src="src/images/image3.png" class="w-[150px] h-auto">
+        </div>
+      </div>
+      <!-- #endregion card 3 -->
+
+
+      <!-- #region card 4 -->
+      <div
+        class="w-full sm:w-full md:w-[48%] lg:w-[32%] h-[120px] rounded-[25px] shadow-lg hover:shadow-2xl hover:-translate-y-1 transition-transform transition-shadow bg-gradient-to-br from-[#a4d0fc] to-[#caa8c5] flex items-center justify-end">
+        <div class="flex justify-between items-center w-full px-7">
+          <div>
+            <p class="font-bold mb-2 text-gray-800 text-xl">لنوو Lenovo</p>
+            <button
+              class="cursor-pointer text-[12px] py-1 text-gray-800 bg-pink-300 hover:bg-[#e1a9b3] font-bold rounded-lg px-5 lg:px-3">مشاهده
+              و خرید</button>
+          </div>
+          <img src="src/images/image1.png" class="w-[150px] h-auto">
+        </div>
+      </div>
+      <!-- #endregion card 4 -->
+
+
+      <!-- #region card 5 -->
+      <div
+        class="w-full sm:w-full md:w-[48%] lg:w-[32%] h-[120px] rounded-[25px] shadow-lg hover:shadow-2xl hover:-translate-y-1 transition-transform transition-shadow bg-gradient-to-br from-[#a4d0fc] to-[#caa8c5] flex items-center justify-end">
+        <div class="flex justify-between items-center w-full px-7">
+          <div>
+            <p class="font-bold mb-2 text-gray-800 text-xl">لنوو Lenovo</p>
+            <button
+              class="cursor-pointer text-[12px] py-1 text-gray-800 bg-pink-300 hover:bg-[#e1a9b3] font-bold rounded-lg px-5 lg:px-3">مشاهده
+              و خرید</button>
+          </div>
+          <img src="src/images/image2.png" class="w-[150px] h-auto">
+        </div>
+      </div>
+      <!-- #endregion card 5 -->
+
+
+      <!-- #region card 6 -->
+      <div
+        class="w-full sm:w-full md:w-[48%] lg:w-[32%] h-[120px] rounded-[25px] shadow-lg hover:shadow-2xl hover:-translate-y-1 transition-transform transition-shadow bg-gradient-to-br from-[#a4d0fc] to-[#caa8c5] flex items-center justify-end">
+        <div class="flex justify-between items-center w-full px-7">
+          <div>
+            <p class="font-bold mb-2 text-gray-800 text-xl">لنوا Lenova</p>
+            <button
+              class="cursor-pointer text-[12px] py-1 text-gray-800 bg-pink-300 hover:bg-[#e1a9b3] font-bold rounded-lg px-5 lg:px-3">مشاهده
+              و خرید</button>
+          </div>
+          <img src="src/images/image3.png" class="w-[150px] h-auto">
+        </div>
+      </div>
+      <!-- #endregion card 6 -->
+
+
+    </section>
+  </div>
+  <!-- #endregion card products -->
+  <!-- #endregion products & hero -->
+
+
+
+
+  <!-- #region category -->
+  <!-- #region title category -->
+  <div class="text-center mt-[4rem]">
+    <h1 class="inline-block font-bold text-xl">
+      خرید بر اساس دسته بندی
+      <svg class="w-52 h-4 mt-1 mx-auto" viewBox="0 0 300 10" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0 5 Q75 0 150 5 T300 5" stroke="#F9A8D4" stroke-width="3" fill="transparent" />
+      </svg>
+    </h1>
+  </div>
+  <!-- #endregion title category -->
+
+
+  <!-- #region card category -->
+  <div
+    class="w-[88%] md:flex md:flex-wrap md:justify-between justify-center items-start mt-[4rem] mx-auto gap-8 md:gap-5">
+
+
+
+    <!-- #region card1-->
+    <div class="flex flex-col mx-auto mb-8 w-[70%] md:w-[40%]  lg:w-[10%] ">
+      <div
+        class="relative product-1 w-full rounded-2xl bg-gradient-to-br from-[#f9c5cd] to-[#85b7e8] shadow-xl rotate-6">
+        <div class="absolute inset-0 border border-gray-500 rounded-2xl rotate-[-10deg]"></div>
+        <img src="src/images/1.png" class="mx-auto" alt="">
+      </div>
+      <h1 class="font-bold text-center mt-8 w-full">لنوا – Lenova</h1>
+    </div>
+    <!-- #end region card2 -->
+
+
+
+    <!-- #region card2-->
+    <div class="flex flex-col mx-auto mb-8 w-[70%] md:w-[40%]  lg:w-[10%] ">
+      <div
+        class="relative product-1 w-full rounded-2xl bg-gradient-to-br from-[#f9c5cd] to-[#85b7e8] shadow-xl rotate-6">
+        <div class="absolute inset-0 border border-gray-500 rounded-2xl rotate-[-10deg]"></div>
+        <img src="src/images/images 4.png" class="mx-auto" alt="">
+      </div>
+      <h1 class="font-bold text-center mt-8 w-full">دل – Dell</h1>
+    </div>
+    <!-- #endregion card2-->
+
+
+
+    <!-- #region card3-->
+    <div class="flex flex-col mx-auto mb-8 w-[70%] md:w-[40%] lg:w-[10%] ">
+      <div
+        class="relative product-1 w-full rounded-2xl bg-gradient-to-br from-[#f9c5cd] to-[#85b7e8] shadow-xl rotate-6">
+        <div class="absolute inset-0 border border-gray-500 rounded-2xl rotate-[-10deg]"></div>
+        <img src="src/images/3.png" class="mx-auto" alt="">
+      </div>
+      <h1 class="font-bold text-center mt-8 w-full">ایسوس – ASUS</h1>
+    </div>
+    <!-- #endregion card3-->
+
+
+
+    <!-- #region card4-->
+    <div class="flex flex-col mx-auto mb-8 w-[70%] md:w-[40%] lg:w-[10%] ">
+      <div
+        class="relative product-1 w-full rounded-2xl bg-gradient-to-br from-[#f9c5cd] to-[#85b7e8] shadow-xl rotate-6">
+        <div class="absolute inset-0 border border-gray-500 rounded-2xl rotate-[-10deg]"></div>
+        <img src="src/images/1.png" class="mx-auto" alt="">
+      </div>
+      <h1 class="font-bold text-center mt-8 w-full">اچ‌پی – HP </h1>
+    </div>
+    <!-- #endregion card4-->
+
+
+
+    <!-- #region card5-->
+    <div class="flex flex-col mx-auto mb-8 w-[70%] md:w-[40%] lg:w-[10%] ">
+      <div
+        class="relative product-1 w-full rounded-2xl bg-gradient-to-br from-[#f9c5cd] to-[#85b7e8] shadow-xl rotate-6">
+        <div class="absolute inset-0 border border-gray-500 rounded-2xl rotate-[-10deg]"></div>
+        <img src="src/images/3.png" class="mx-auto" alt="">
+      </div>
+      <h1 class="font-bold text-center mt-8 w-full">اپل – Apple</h1>
+    </div>
+    <!-- #endregion card5-->
+
+
+
+    <!-- #region card6-->
+    <div class="flex flex-col mx-auto mb-8 w-[70%] md:w-[40%] lg:w-[10%] ">
+      <div
+        class="relative product-1 w-full rounded-2xl bg-gradient-to-br from-[#f9c5cd] to-[#85b7e8] shadow-xl rotate-6">
+        <div class="absolute inset-0 border border-gray-500 rounded-2xl rotate-[-10deg]"></div>
+        <img src="src/images/3.png" class="mx-auto" alt="">
+      </div>
+      <h1 class="font-bold text-center mt-8 w-full">ایسر – Acer</h1>
+    </div>
+    <!-- #endregion card6-->
+
+
+
+    <!-- #region card7-->
+    <div class="flex flex-col mx-auto mb-8 w-[70%] md:w-[40%] lg:w-[10%] ">
+      <div
+        class="relative product-1 w-full rounded-2xl bg-gradient-to-br from-[#f9c5cd] to-[#85b7e8] shadow-xl rotate-6">
+        <div class="absolute inset-0 border border-gray-500 rounded-2xl rotate-[-10deg]"></div>
+        <img src="src/images/images 4.png" class="mx-auto" alt="">
+      </div>
+      <h1 class="font-bold text-center mt-8 w-full">توشیبا – Toshiba</h1>
+    </div>
+    <!-- #endregion card7-->
+
+
+
+    <!-- #region card8-->
+    <div class="flex flex-col mx-auto mb-8 w-[70%] md:w-[40%] lg:w-[10%] ">
+      <div
+        class="relative product-1 w-full rounded-2xl bg-gradient-to-br from-[#f9c5cd] to-[#85b7e8] shadow-xl rotate-6">
+        <div class="absolute inset-0 border border-gray-500 rounded-2xl rotate-[-10deg]"></div>
+        <img src="src/images/images 4.png" class="mx-auto" alt="">
+      </div>
+      <h1 class="font-bold text-center mt-8 w-full">ام‌اس‌آی – MSI </h1>
+    </div>
+    <!-- #endregion card8-->
+
+
+
+    <!-- #region card9-->
+    <div class="flex flex-col mx-auto mb-8 w-[70%] md:w-[40%] lg:w-[10%] ">
+      <div
+        class="relative product-1 w-full rounded-2xl bg-gradient-to-br from-[#f9c5cd] to-[#85b7e8] shadow-xl rotate-6">
+        <div class="absolute inset-0 border border-gray-500 rounded-2xl rotate-[-10deg]"></div>
+        <img src="src/images/1.png" class="mx-auto" alt="">
+      </div>
+      <h1 class="font-bold text-center mt-8 w-full">سامسونگ – Samsung</h1>
+    </div>
+    <!-- #endregion card9-->
+
+
+
+    <!-- #region card10-->
+    <div class="flex flex-col mx-auto mb-8 w-[70%] md:w-[40%] lg:w-[10%] ">
+      <div
+        class="relative product-1 w-full rounded-2xl bg-gradient-to-br from-[#f9c5cd] to-[#85b7e8] shadow-xl rotate-6">
+        <div class="absolute inset-0 border border-gray-500 rounded-2xl rotate-[-10deg]"></div>
+        <img src="src/images/5.png" class="mx-auto" alt="">
+      </div>
+      <h1 class="font-bold text-center mt-8 w-full">لایف‌بوک – Fujitsu Lifebook</h1>
+    </div>
+    <!-- #endregion card10-->
+
+
+
+    <!-- #region card11-->
+    <div class="flex flex-col mb-8 mx-auto w-[70%] md:w-[40%] lg:w-[10%] ">
+      <div
+        class="relative product-1 w-full rounded-2xl bg-gradient-to-br from-[#f9c5cd] to-[#85b7e8] shadow-xl rotate-6">
+        <div class="absolute inset-0 border border-gray-500 rounded-2xl rotate-[-10deg]"></div>
+        <img src="src/images/3.png" class="mx-auto" alt="">
+      </div>
+      <h1 class="font-bold text-center mt-8 w-full">هواوی – Huawei</h1>
+    </div>
+    <!-- #endregion card11-->
+
+
+
+    <!-- #region card12-->
+    <div class="flex flex-col mx-auto mb-8 w-[70%] md:w-[40%] lg:w-[10%] ">
+      <div
+        class="relative product-1 w-full rounded-2xl bg-gradient-to-br from-[#f9c5cd] to-[#85b7e8] shadow-xl rotate-6">
+        <div class="absolute inset-0 border border-gray-500 rounded-2xl rotate-[-10deg]"></div>
+        <img src="src/images/5.png" class="mx-auto" alt="">
+      </div>
+      <h1 class="font-bold text-center mt-8 w-full">مایکروسافت – Microsoft</h1>
+    </div>
+    <!-- #endregion card12-->
+
+
+    <!-- #region card13-->
+    <div class="flex flex-col mx-auto mb-8 w-[70%] md:w-[40%] lg:w-[10%] ">
+      <div
+        class="relative product-1 w-full rounded-2xl bg-gradient-to-br from-[#f9c5cd] to-[#85b7e8] shadow-xl rotate-6">
+        <div class="absolute inset-0 border border-gray-500 rounded-2xl rotate-[-10deg]"></div>
+        <img src="src/images/images 4.png" class="mx-auto" alt="">
+      </div>
+      <h1 class="font-bold text-center mt-8 w-full">لایف‌بوک – Fujitsu Lifebook</h1>
+    </div>
+    <!-- #endregion card13-->
+
+
+
+    <!-- #region card14-->
+    <div class="flex flex-col mx-auto mb-8 w-[70%] md:w-[40%] lg:w-[10%] ">
+      <div
+        class="relative product-1 w-full rounded-2xl bg-gradient-to-br from-[#f9c5cd] to-[#85b7e8] shadow-xl rotate-6">
+        <div class="absolute inset-0 border border-gray-500 rounded-2xl rotate-[-10deg]"></div>
+        <img src="src/images/3.png" class="mx-auto" alt="">
+      </div>
+      <h1 class="font-bold text-center mt-8 w-full">سامسونگ – Samsung</h1>
+    </div>
+    <!-- #endregion card14-->
+
+
+
+    <!-- #region card15-->
+    <div class="flex flex-col mx-auto mb-8 w-[70%] md:w-[40%] lg:w-[10%] ">
+      <div
+        class="relative product-1 w-full rounded-2xl bg-gradient-to-br from-[#f9c5cd] to-[#85b7e8] shadow-xl rotate-6">
+        <div class="absolute inset-0 border border-gray-500 rounded-2xl rotate-[-10deg]"></div>
+        <img src="src/images/1.png" class="mx-auto" alt="">
+      </div>
+      <h1 class="font-bold text-center mt-8 w-full">شیائومی – Xiaomi</h1>
+    </div>
+    <!-- #endregion card15-->
+
+
+
+    <!-- #region card16-->
+    <div class="flex flex-col mx-auto mb-8 w-[70%] md:w-[40%] lg:w-[10%] ">
+      <div
+        class="relative product-1 w-full rounded-2xl bg-gradient-to-br from-[#f9c5cd] to-[#85b7e8] shadow-xl rotate-6">
+        <div class="absolute inset-0 border border-gray-500 rounded-2xl rotate-[-10deg]"></div>
+        <img src="src/images/3.png" class="mx-auto" alt="">
+      </div>
+      <h1 class="font-bold text-center mt-8 w-full">دل ویرتوسو – Dell Vostro</h1>
+    </div>
+    <!-- #endregion card16-->
+
+  </div>
+  <!-- #endregion card category -->
+  <!-- #endregion category -->
+
+
+
+
+  <!-- #region discount card -->
+
+  <!-- #region title discount -->
+  <div class="w-[88%] mb-12 mt-12 flex mx-auto">
+    <div class="border-r-4 border-[#ef8d9d]"></div>
+    <h1 class="font-bold text-lg md:text-xl mr-1"> محصولات تخفیف دار</h1>
+    <div class="flex items-center cursor-pointer">
+      <span class="text-gray-400 text-[12px] mr-3 ">مشاهده همه</span>
+      <i class="bi bi-arrow-left mr-2 "></i>
+    </div>
+  </div>
+  <!-- #endregion title discount -->
+
+
+  <!-- #region father discount card -->
+  <div class="w-[88%] mx-auto mt-4 md:flex md:flex-wrap md:justify-between gap-5">
+
+    <!-- #region discount card1 -->
+    <div class="product-1 w-[80%] mx-auto md:w-[40%] lg:w-[20%] mb-5 rounded-2xl px-4 bg-[#ccbcbe] shadow-xl">
+
+      <!-- #region hreat icon1 -->
+      <div class="flex justify-between pt-2">
+        <i class="bi bi-suit-heart"></i>
+        <span class="flex items-center justify-center text-white rounded-3xl px-2 text-[10px] bg-red-600">
+          10%
+        </span>
+      </div>
+      <!-- #endregion hreat icon1 -->
+
+      <img src="src/images/card1.png" class="mx-auto py-5" alt="">
+      <h1 class="font-bold w-full">لنوا – Lenova</h1>
+
+      <div class="flex justify-between ">
+
+        <div
+          class="rounded-xl mb-3 w-[40px] h-[40px] mt-3 bg-blue-100 hover:bg-blue-200 flex items-center justify-center">
+          <i class="bi bi-cart4 text-[18px] cursor-pointer"></i>
+        </div>
+
+        <div class="relative">
+          <span class="flex items-center line-through text-[12px] mt-3 text-gray-500">
+            60,000,000
+          </span>
+          <span class="flex items-center">
+            50,000,000
+            <span class="text-gray-500 text-[12px] mr-1">تومان</span>
+          </span>
+        </div>
+
+      </div>
+    </div>
+    <!-- #endregion discount card1 -->
+
+
+    <!-- #region discount card2 -->
+    <div class="product-1 w-[80%] mx-auto md:w-[40%] lg:w-[20%] mb-5 rounded-2xl px-4 bg-[#ccbcbe] shadow-xl">
+
+      <!-- #region hreat icon2 -->
+      <div class="flex justify-between pt-2">
+        <i class="bi bi-suit-heart"></i>
+        <span class="flex items-center justify-center text-white rounded-3xl px-2 text-[10px] bg-red-600">
+          10%
+        </span>
+      </div>
+      <!-- #endregion hreat icon2 -->
+
+      <img src="src/images/card1.png" class="mx-auto py-5" alt="">
+      <h1 class="font-bold w-full">لنوا – Lenova</h1>
+
+      <div class="flex justify-between mb-2">
+
+        <div
+          class="rounded-xl mb-3 w-[40px] h-[40px] mt-3 bg-blue-100 hover:bg-blue-200 flex items-center justify-center">
+          <i class="bi bi-cart4 text-[18px] cursor-pointer"></i>
+        </div>
+
+        <div class="relative">
+          <span class="flex items-center line-through text-[12px] mt-3 text-gray-500">
+            60,000,000
+          </span>
+          <span class="flex items-center">
+            50,000,000
+            <span class="text-gray-500 text-[12px] mr-1">تومان</span>
+          </span>
+        </div>
+
+      </div>
+    </div>
+    <!-- #endregion discount card2 -->
+
+
+
+    <!-- #endregion discount card3 -->
+    <div class="product-1 w-[80%] mx-auto md:w-[40%] lg:w-[20%] mb-5 rounded-2xl px-4 bg-[#ccbcbe] shadow-xl">
+
+      <!-- #region hreat icon3 -->
+      <div class="flex justify-between pt-2">
+        <i class="bi bi-suit-heart"></i>
+        <span class="flex items-center justify-center text-white rounded-3xl px-2 text-[10px] bg-red-600">
+          10%
+        </span>
+      </div>
+      <!-- #endregion hreat icon3 -->
+
+      <img src="src/images/card1.png" class="mx-auto py-5" alt="">
+      <h1 class="font-bold w-full">لنوا – Lenova</h1>
+
+      <div class="flex justify-between mb-2">
+
+        <div
+          class="rounded-xl mb-3 w-[40px] h-[40px] mt-3 bg-blue-100 hover:bg-blue-200 flex items-center justify-center">
+          <i class="bi bi-cart4 text-[18px] cursor-pointer"></i>
+        </div>
+
+        <div class="relative">
+          <span class="flex items-center line-through text-[12px] mt-3 text-gray-500">
+            60,000,000
+          </span>
+          <span class="flex items-center">
+            50,000,000
+            <span class="text-gray-500 text-[12px] mr-1">تومان</span>
+          </span>
+        </div>
+
+      </div>
+    </div>
+    <!-- #endregion discount card3 -->
+
+
+    <!-- #region discount card4 -->
+    <div class="product-1 w-[80%] mx-auto md:w-[40%] lg:w-[20%] mb-5 rounded-2xl px-4 bg-[#ccbcbe] shadow-xl">
+
+      <!-- #region hreat icon4 -->
+      <div class="flex justify-between pt-2">
+        <i class="bi bi-suit-heart"></i>
+        <span class="flex items-center justify-center text-white rounded-3xl px-2 text-[10px] bg-red-600">
+          10%
+        </span>
+      </div>
+      <!-- #endregion hreat icon4 -->
+
+      <img src="src/images/card1.png" class="mx-auto py-5" alt="">
+      <h1 class="font-bold w-full">لنوا – Lenova</h1>
+
+      <div class="flex justify-between mb-2">
+
+        <div
+          class="rounded-xl mb-3 w-[40px] h-[40px] mt-3 bg-blue-100 hover:bg-blue-200 flex items-center justify-center">
+          <i class="bi bi-cart4 text-[18px] cursor-pointer"></i>
+        </div>
+
+        <div class="relative">
+          <span class="flex items-center line-through text-[12px] mt-3 text-gray-500">
+            60,000,000
+          </span>
+          <span class="flex items-center">
+            50,000,000
+            <span class="text-gray-500 text-[12px] mr-1">تومان</span>
+          </span>
+        </div>
+
+      </div>
+    </div>
+    <!-- #endregion discount card4 -->
+
+  </div>
+  <!-- #endregion father discount card -->
+  <!-- #endregion discount card -->
+
+
+
+
+  <!-- #region sale card -->
+
+  <!-- #region title sale -->
+  <div class="w-[88%] mb-12 mt-12 flex mx-auto">
+    <div class="border-r-4 border-[#ef8d9d]"></div>
+    <h1 class="font-bold text-lg md:text-xl mr-1">محصولات پر فروش</h1>
+    <div class="flex items-center cursor-pointer">
+      <span class="text-gray-400 text-[12px] mr-3 ">مشاهده همه</span>
+      <i class="bi bi-arrow-left mr-2 "></i>
+    </div>
+  </div>
+  <!-- #endregion title sale -->
+
+
+  <!-- #region father sale card -->
+  <div class="w-[88%] mx-auto mt-4 md:flex md:flex-wrap md:justify-between gap-5">
+
+
+    <!-- #region sale card1 -->
+    <div class="product-1 w-[80%] mx-auto md:w-[40%] lg:w-[20%] mb-5 rounded-2xl px-4 bg-[#ccbcbe] shadow-xl">
+
+      <!-- #region sale icon1 -->
+      <div class="flex justify-between pt-2">
+        <i class="bi bi-suit-heart"></i>
+        <span class="flex items-center justify-center text-white rounded-3xl px-2 text-[10px] bg-red-600">
+          10%
+        </span>
+      </div>
+      <!-- #endregion sale icon1 -->
+
+      <img src="src/images/card2.png" class="mx-auto py-5 w-[300px]" alt="">
+      <h1 class="font-bold w-full">لنوا – Lenova</h1>
+
+      <div class="flex justify-between ">
+
+        <div
+          class="rounded-xl mb-3 w-[40px] h-[40px] mt-3 bg-blue-100 hover:bg-blue-200 flex items-center justify-center">
+          <i class="bi bi-cart4 text-[18px] cursor-pointer"></i>
+        </div>
+
+        <div class="relative">
+          <span class="flex items-center line-through text-[12px] mt-3 text-gray-500">
+            60,000,000
+          </span>
+          <span class="flex items-center">
+            50,000,000
+            <span class="text-gray-500 text-[12px] mr-1">تومان</span>
+          </span>
+        </div>
+
+      </div>
+    </div>
+    <!-- #endregion sale card1 -->
+
+
+    <!-- #region sale card2 -->
+    <div class="product-1 w-[80%] mx-auto md:w-[40%] lg:w-[20%] mb-5 rounded-2xl px-4 bg-[#ccbcbe] shadow-xl">
+
+      <!-- #region sale icon2 -->
+      <div class="flex justify-between pt-2">
+        <i class="bi bi-suit-heart"></i>
+        <span class="flex items-center justify-center text-white rounded-3xl px-2 text-[10px] bg-red-600">
+          10%
+        </span>
+      </div>
+      <!-- #endregion sale icon2 -->
+
+      <img src="src/images/card2.png" class="mx-auto w-[300px] py-5" alt="">
+      <h1 class="font-bold w-full">لنوا – Lenova</h1>
+
+      <div class="flex justify-between mb-2">
+
+        <div
+          class="rounded-xl mb-3 w-[40px] h-[40px] mt-3 bg-blue-100 hover:bg-blue-200 flex items-center justify-center">
+          <i class="bi bi-cart4 text-[18px] cursor-pointer"></i>
+        </div>
+
+        <div class="relative">
+          <span class="flex items-center line-through text-[12px] mt-3 text-gray-500">
+            60,000,000
+          </span>
+          <span class="flex items-center">
+            50,000,000
+            <span class="text-gray-500 text-[12px] mr-1">تومان</span>
+          </span>
+        </div>
+
+      </div>
+    </div>
+    <!-- #endregion sale card2 -->
+
+
+
+    <!-- #endregion sale card3 -->
+    <div class="product-1 w-[80%] mx-auto md:w-[40%] lg:w-[20%] mb-5 rounded-2xl px-4 bg-[#ccbcbe] shadow-xl">
+
+      <!-- #region sale icon3 -->
+      <div class="flex justify-between pt-2">
+        <i class="bi bi-suit-heart"></i>
+        <span class="flex items-center justify-center text-white rounded-3xl px-2 text-[10px] bg-red-600">
+          10%
+        </span>
+      </div>
+      <!-- #endregion sale icon3 -->
+
+      <img src="src/images/card2.png" class="mx-auto w-[300px] py-5" alt="">
+      <h1 class="font-bold w-full">لنوا – Lenova</h1>
+
+      <div class="flex justify-between mb-2">
+
+        <div
+          class="rounded-xl mb-3 w-[40px] h-[40px] mt-3 bg-blue-100 hover:bg-blue-200 flex items-center justify-center">
+          <i class="bi bi-cart4 text-[18px] cursor-pointer"></i>
+        </div>
+
+        <div class="relative">
+          <span class="flex items-center line-through text-[12px] mt-3 text-gray-500">
+            60,000,000
+          </span>
+          <span class="flex items-center">
+            50,000,000
+            <span class="text-gray-500 text-[12px] mr-1">تومان</span>
+          </span>
+        </div>
+
+      </div>
+    </div>
+    <!-- #endregion discount card3 -->
+
+
+
+    <!-- #region sale card4 -->
+    <div class="product-1 w-[80%] mx-auto md:w-[40%] lg:w-[20%] mb-5 rounded-2xl px-4 bg-[#ccbcbe] shadow-xl">
+
+      <!-- #region sale icon4 -->
+      <div class="flex justify-between pt-2">
+        <i class="bi bi-suit-heart"></i>
+        <span class="flex items-center justify-center text-white rounded-3xl px-2 text-[10px] bg-red-600">
+          10%
+        </span>
+      </div>
+      <!-- #endregion sale icon4 -->
+
+      <img src="src/images/card2.png" class="mx-auto w-[300px] py-5" alt="">
+      <h1 class="font-bold w-full">لنوا – Lenova</h1>
+
+      <div class="flex justify-between mb-2">
+
+        <div
+          class="rounded-xl mb-3 w-[40px] h-[40px] mt-3 bg-blue-100 hover:bg-blue-200 flex items-center justify-center">
+          <i class="bi bi-cart4 text-[18px] cursor-pointer"></i>
+        </div>
+
+        <div class="relative">
+          <span class="flex items-center line-through text-[12px] mt-3 text-gray-500">
+            60,000,000
+          </span>
+          <span class="flex items-center">
+            50,000,000
+            <span class="text-gray-500 text-[12px] mr-1">تومان</span>
+          </span>
+        </div>
+
+      </div>
+    </div>
+    <!-- #endregion sale card4 -->
+
+  </div>
+  <!-- #endregion father sale card -->
+  <!-- #endregion discount card -->
+
+
+
+
+  <!-- #region about us -->
+  <div
+    class="w-[88%] md:w-full lg:w-[88%] mx-auto mt-[6rem] md:flex md:flex-wrap md:items-center  md:justify-between gap-4 ">
+
+    <div class="mx-auto mb-8 w-[75%] md:flex md:items-center lg:w-[25%] md:w-[30%] md:ml-4 md:mr-10 lg:ml-0 lg:mr-9">
+      <div class="relative product-1 rounded-2xl bg-gradient-to-br rotate-4">
+        <img src="src/images/about.jpg" class=" mx-auto rounded-xl w-full md:w-[250px] lg:w-[full]" alt="">
+        <div class="absolute inset-0 border border-gray-500 rounded-2xl rotate-[-7deg]"></div>
+      </div>
+    </div>
+
+    <div class="w-full md:w-[60%] lg:w-[65%] mr-9 md:mr-0">
+
+      <div class="mb-[2rem]">
+        <h1 class="font-bold">درباره ما</h1>
+        <svg class="w-[70px] h-4 mt-1" viewBox="0 0 300 10" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0 5 Q75 0 150 5 T300 5" stroke="#F9A8D4" stroke-width="8" fill="transparent" />
+        </svg>
+      </div>
+
+      <div class="">
+        <h1 class="font-bold">چرا فروشگاه ما؟</h1>
+        <p class="w-[90%] ">
+          ما فروشگاه خود را بر پایهٔ ارائه تجربه‌ای مطمئن، راحت و لذت‌بخش بنا کرده‌ایم تا هر خرید برای شما تبدیل به یک
+          انتخاب آگاهانه و بدون نگرانی شود.
+          تمام محصولات ما پس از بررسی دقیق کیفیت، اصالت و کارایی انتخاب می‌شوند تا مطمئن باشید چیزی که دریافت می‌کنید
+          دقیقاً همان چیزی است که انتظارش را دارید.
+          قیمت‌گذاری منصفانه در کنار پیشنهادهای ویژه و تخفیف‌های واقعی باعث می‌شود همیشه بهترین ارزش را در برابر
+          هزینه‌ای که می‌کنید دریافت کنید.
+          تیم پشتیبانی ما در تمام مراحل خرید—از زمان انتخاب تا لحظه تحویل—در کنار شماست تا هر مشکلی در سریع‌ترین زمان
+          ممکن حل شود.
+          ارسال سریع، بسته‌بندی استاندارد و پیگیری لحظه‌ای سفارش‌ها، خیال شما را از بابت تحویل سالم و به‌موقع کاملاً
+          راحت می‌کند.
+          و در نهایت، هدف اصلی ما فقط فروش نیست؛ ایجاد یک تجربه اعتمادساز و بلندمدت است تا هر بار با خیال راحت به ما
+          برگردید.
+        </p>
+        <button class="cursor-pointer bg-gray-400 hover:bg-gray-500 mt-6 mb-6 rounded-md px-2 py-1">
+          بیشتر بخوانید
+          <i class="bi bi-arrow-up-left"></i>
+        </button>
+      </div>
+    </div>
+
+  </div>
+  <!-- #endregion about us -->
+
+
+
+
+
+  <!-- #region form -->
+  <div class="relative w-[88%]  lg:w-[88%] mx-auto mt-[4rem] ">
+
+    <div class="absolute inset-0 rounded-xl  bg-[#b7d2ef] w-full
+     rotate-[-3deg] sm:h-[130px] h-[140px] md:h-[130px] lg:rotate-[-2deg]">
+    </div>
+
+    <div class="relative w-full bg-[#e7b8cc] md:h-[130px] h-auto
+     md:flex md:justify-between rounded-xl py-3 px-4 md:items-center">
+
+      <div class="flex items-center justify-center">
+
+        <i class="fa fa-chevron-down text-gray-700 fa-2x bg-[#b7d2ef] p-2 rounded-lg" aria-hidden="true"></i>
+
+        <div class="flex flex-col mr-3">
+          <h1 class="font-bold text-[14px] lg:text-[14px]  xl:text-[15px]">همین حالا عضو شوید</h1>
+          <p class="text-[14px] lg:text-[14px] xl:text-[15px]">
+            با عضویت در خبرنامه اولین نفری باشید که ار تخفیف ها و محصولات جدید با خبر میشوید.
+          </p>
+        </div>
+
+      </div>
+
+      <input type="text" placeholder="ایمیل یا شماره موبایل" class="mx-auto bg-white outline-0 border-0 rounded-lg text-gray-500 w-full lg:w-[40%]  xl:w-[50%] 
+              p-4 lg:p-5 h-8 border-2 border-gray-300 mt-4">
+
+
+
+    </div>
+  </div>
+  <!-- #endregion form -->
+
+
+
+
+
+  <!-- #region footer -->
+  <footer class="mt-[5rem]  mx-auto bg-blue-100 p-4 ">
+    <div class=" mx-auto px-5 mt-2 flex flex-wrap gap-x-[4rem] md:gap-x-[3rem] lg:justify-around lg:gap-x-0 md:justify-center md:px-0 gap-y-4 lg:px-0">
+
+      <div class="">
+        <h1 class="text-[12px] font-bold lg:text-[16px]">لینک های مهم</h1>
+        <p class="text-[12px] cursor-pointer lg:text-[15px]">درباره ما</p>
+        <p class="text-[12px] cursor-pointer lg:text-[15px]">تماس با ما</p>
+        <p class="text-[12px] cursor-pointer lg:text-[15px]">سوالات متداول</p>
+        <p class="text-[12px] cursor-pointer lg:text-[15px]">پیگیری سفارش</p>
+      </div>
+
+
+      <div class="">
+        <h1 class="text-[12px] font-bold lg:text-[16px]">دسته بندی</h1>
+        <p class="text-[12px] cursor-pointer lg:text-[15px]">لنوا – Lenova</p>
+        <p class="text-[12px] cursor-pointer lg:text-[15px]">دل – Dell</p>
+        <p class="text-[12px] cursor-pointer lg:text-[15px]">ایسوس – ASUS</p>
+        <p class="text-[12px] cursor-pointer lg:text-[15px]">اپل – Apple</p>
+        <p class="text-[12px] cursor-pointer lg:text-[15px]">توشیبا – Toshiba</p>
+      </div>
+
+
+      <div class="">
+        <h1 class="text-[12px] font-bold lg:text-[16px]">خدمات</h1>
+        <p class="text-[12px] cursor-pointer lg:text-[15px]">ضمانت مرجوعی کالا</p>
+        <p class="text-[12px] cursor-pointer lg:text-[15px]">پشتیبانی انلاین/تلفنی</p>
+        <p class="text-[12px] cursor-pointer lg:text-[15px]">ارسال سریع</p>
+        <p class="text-[12px] cursor-pointer lg:text-[15px]">پرداخت امن</p>
+      </div>
+
+      <div class="">
+        <h1 class="logo text-[1.25rem] lg:text-[1.5rem]">سرای استوک</h1>
+        <p class="text-[12px] cursor-pointer   md:w-[100px] lg:w-[300px] lg:text-[15px]">فروشگاه سرای استوک وارد کننده مستقیم لپتاپ استوک است. هدف ما ارایه محصولات
+          بروز با بهترین قیمت و خدمات
+          پشتیبانی مطمین است.
+        </p>
+      </div>
+
+
+      <div class="">
+        <h1 class="text-[12px] font-bold mt-3 lg:text-[16px]">ارتباط با ما</h1>
+
+        <div class="mt-3 d-flex align-items-center flex-row-reverse">
+          <i class="bi bi-telephone-fill"></i>
+          <span dir="ltr">912 345 6789</span>
+        </div>
+
+        <div class="mt-2">
+          <i class="bi bi-envelope-fill"></i> example@gmail.com
+        </div>
+      </div>
+
+    </div>
+  </footer>
+  <!-- #endregion footer -->
+
+
+
+</body>
+
+</html>
